@@ -1,6 +1,6 @@
 # EvoWindowManager
 
-A Windows PowerShell tool for managing EvoERP form window positions and sizes.
+A Windows tool for managing EvoERP form window positions and sizes.
 
 ## Problem solved
 
@@ -35,18 +35,8 @@ updates the registry so the fix persists across sessions.
 
 ## Usage
 
-### Option A — Run the signed executable (no PowerShell setup needed)
-
 Double-click **`EvoWindowManager.exe`**. Accept the UAC prompt (admin required to move
 windows owned by other processes).
-
-### Option B — Run the PowerShell script directly
-
-```powershell
-powershell.exe -ExecutionPolicy Bypass -File EvoWindowManager.ps1
-```
-
-The script self-elevates to admin automatically.
 
 ### Command format
 
@@ -75,6 +65,8 @@ DWORD. Negative coordinates (common on multi-monitor systems where a secondary m
 is to the left/above the primary) wrap around 2³² — EvoWindowManager handles this
 transparently.
 
+See `evo-window-position-storage.md` for full registry documentation.
+
 ---
 
 ## Requirements
@@ -89,17 +81,17 @@ transparently.
 
 | File | Description |
 |------|-------------|
-| `EvoWindowManager.exe` | Signed standalone executable (no PowerShell setup required) |
-| `EvoWindowManager.ps1` | Source script |
+| `EvoWindowManager.exe` | Signed standalone executable |
 | `EVOWindowManagerIcon.ico` | Application icon |
 | `EVOWindowManagerIcon.png` | Icon source (PNG) |
+| `evo-window-position-storage.md` | Registry documentation |
 
 ---
 
 ## Code signing
 
-`EvoWindowManager.exe` and `EvoWindowManager.ps1` are signed with the i2 Systems
-code-signing certificate (`CN=i2TSinclair, O=i2 Systems`).
+`EvoWindowManager.exe` is signed with the i2 Systems code-signing certificate
+(`CN=i2TSinclair, O=i2 Systems`).
 
 ---
 
