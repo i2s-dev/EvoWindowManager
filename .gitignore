@@ -1,0 +1,11 @@
+# PowerShell
+*.ps1xml
+
+# Build artifacts
+*.pdb
+*.ilk
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
